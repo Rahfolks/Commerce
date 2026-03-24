@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BüsCo – Passagens de Ônibus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">BüsCo</a>
+      <nav class="header-nav" id="headerNav">
+        <a href="#" class="nav-link">Conheça a BusCo</a>
+        <a href="#" class="nav-link nav-link--icon">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          Meus Pedidos
+        </a>
+        <a href="#" class="nav-link nav-link--icon">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          Precisa de Ajuda?
+        </a>
+        <button class="btn-user-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Olá, Maria Clara
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-breadcrumb">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9"/></svg>
+        Passagens de ônibus: Ida São Paulo – SP para Rio de Janeiro – RJ
+      </p>
+      <div class="search-bar">
+        <div class="search-field search-field--origin">
+          <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6E00CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <div class="field-content">
+            <span class="field-label">Origem</span>
+            <input type="text" class="field-input" value="São Paulo – SP" aria-label="Origem" />
+          </div>
+        </div>
+
+        <button class="btn-swap" aria-label="Inverter origem e destino" id="swapBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16V4m0 0L3 8m4-4l4 4"/><path d="M17 8v12m0 0l4-4m-4 4l-4-4"/></svg>
+        </button>
+
+        <div class="search-field search-field--dest">
+          <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6E00CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="field-content">
+            <span class="field-label">Destino</span>
+            <input type="text" class="field-input" value="Rio de Janeiro – RJ" aria-label="Destino" />
+          </div>
+        </div>
+
+        <div class="search-field search-field--date">
+          <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6E00CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <div class="field-content">
+            <span class="field-label">Data Ida</span>
+            <input type="text" class="field-input" value="Qua, 26 Mar" aria-label="Data de ida" />
+          </div>
+        </div>
+
+        <div class="search-field search-field--date">
+          <svg class="field-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6E00CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <div class="field-content">
+            <span class="field-label">Data Volta</span>
+            <input type="text" class="field-input" value="Selecionar" aria-label="Data de volta" />
+          </div>
+        </div>
+
+        <button class="btn-search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          Buscar Passagem
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STEPPER ===== -->
+  <section class="stepper-wrap">
+    <div class="stepper">
+      <div class="step step--active">
+        <div class="step-circle">1</div>
+        <div class="step-info">
+          <span class="step-title">Escolha a Passagem</span>
+          <span class="step-sub">Selecione sua viagem</span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step">
+        <div class="step-circle">2</div>
+        <div class="step-info">
+          <span class="step-title">Passageiros</span>
+          <span class="step-sub">Dados pessoais</span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step">
+        <div class="step-circle">3</div>
+        <div class="step-info">
+          <span class="step-title">Pagamento</span>
+          <span class="step-sub">Forma de pagamento</span>
+        </div>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step">
+        <div class="step-circle">4</div>
+        <div class="step-info">
+          <span class="step-title">Confirmação</span>
+          <span class="step-sub">Resumo do pedido</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main-content">
+
+    <button class="sidebar-toggle-btn" id="sidebarToggleBtn" aria-expanded="false" aria-controls="sidebar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/></svg>
+      Filtros
+    </button>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-header-row">
+          <h3 class="sidebar-title">Filtrar por:</h3>
+          <button class="sidebar-close" id="sidebarClose" aria-label="Fechar filtros">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <!-- Horário de partida -->
+        <div class="filter-section">
+          <h4 class="filter-heading">Horário de partida</h4>
+          <div class="time-slots">
+            <button class="time-slot" data-time="madrugada">
+              <svg class="time-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              <span class="time-range">00h05 – 05h59</span>
+              <span class="time-label">Madrugada</span>
+            </button>
+            <button class="time-slot time-slot--active" data-time="manha">
+              <svg class="time-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+              <span class="time-range">06h00 – 11h59</span>
+              <span class="time-label">Manhã</span>
+            </button>
+            <button class="time-slot" data-time="tarde">
+              <svg class="time-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M4.93 19.07l1.41-1.41"/><path d="M17.66 6.34l1.41-1.41"/><path d="M5 17H2"/><path d="M22 17h-3"/><path d="M8 17H2"/><path d="M22 17h-6"/></svg>
+              <span class="time-range">12h00 – 17h59</span>
+              <span class="time-label">Tarde</span>
+            </button>
+            <button class="time-slot" data-time="noite">
+              <svg class="time-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/><circle cx="17" cy="5" r="1" fill="currentColor"/><circle cx="20" cy="9" r="0.7" fill="currentColor"/></svg>
+              <span class="time-range">18h00 – 23h59</span>
+              <span class="time-label">Noite</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Níveis de Conforto -->
+        <div class="filter-section">
+          <h4 class="filter-heading">
+            Níveis de Conforto
+            <span class="info-badge" title="Os filtros representam uma opção de conforto.">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </span>
+          </h4>
+          <p class="filter-sub">Os filtros representam uma opção de conforto.</p>
+          <ul class="comfort-list">
+            <li class="comfort-item">
+              <label class="comfort-label">
+                <input type="checkbox" class="comfort-check" data-comfort="convencional" />
+                <svg class="seat-icon" width="20" height="20" viewBox="0 0 32 32" fill="none"><rect x="8" y="4" width="16" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="16" width="20" height="7" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="23" x2="10" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="23" x2="22" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <div class="comfort-text">
+                  <span class="comfort-name">Convencional</span>
+                  <span class="comfort-desc">Poltrona mais simples</span>
+                </div>
+              </label>
+            </li>
+            <li class="comfort-item">
+              <label class="comfort-label">
+                <input type="checkbox" class="comfort-check" data-comfort="executivo" />
+                <svg class="seat-icon" width="20" height="20" viewBox="0 0 32 32" fill="none"><rect x="8" y="4" width="16" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="16" width="20" height="7" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="23" x2="10" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="23" x2="22" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <div class="comfort-text">
+                  <span class="comfort-name">Executivo</span>
+                  <span class="comfort-desc">Reclinam até 135°</span>
+                </div>
+              </label>
+            </li>
+            <li class="comfort-item">
+              <label class="comfort-label">
+                <input type="checkbox" class="comfort-check" data-comfort="semi-leito" checked />
+                <svg class="seat-icon" width="20" height="20" viewBox="0 0 32 32" fill="none"><rect x="8" y="4" width="16" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="16" width="20" height="7" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="23" x2="10" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="23" x2="22" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <div class="comfort-text">
+                  <span class="comfort-name">Semi Leito</span>
+                  <span class="comfort-desc">Reclinam até 145°</span>
+                </div>
+              </label>
+            </li>
+            <li class="comfort-item">
+              <label class="comfort-label">
+                <input type="checkbox" class="comfort-check" data-comfort="leito" />
+                <svg class="seat-icon" width="20" height="20" viewBox="0 0 32 32" fill="none"><rect x="8" y="4" width="16" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="16" width="20" height="7" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="23" x2="10" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="23" x2="22" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <div class="comfort-text">
+                  <span class="comfort-name">Leito</span>
+                  <span class="comfort-desc">Reclinam até 150°</span>
+                </div>
+              </label>
+            </li>
+            <li class="comfort-item">
+              <label class="comfort-label">
+                <input type="checkbox" class="comfort-check" data-comfort="leito-cama" />
+                <svg class="seat-icon" width="20" height="20" viewBox="0 0 32 32" fill="none"><rect x="8" y="4" width="16" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="16" width="20" height="7" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="23" x2="10" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="22" y1="23" x2="22" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <div class="comfort-text">
+                  <span class="comfort-name">Leito Cama</span>
+                  <span class="comfort-desc">Reclinam até 180°</span>
+                </div>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Benefícios -->
+        <div class="filter-section">
+          <h4 class="filter-heading">Passagens com benefícios</h4>
+          <label class="benefit-label">
+            <input type="checkbox" class="comfort-check" />
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>Exclusivo para pessoas idosas, com Passe Livre ou ID Jovem</span>
+          </label>
+        </div>
+
+        <!-- Características -->
+        <div class="filter-section">
+          <h4 class="filter-heading">Características</h4>
+          <label class="benefit-label">
+            <input type="checkbox" class="comfort-check" />
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><path d="M11 6v5l2 2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 14v-3a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v3"/><circle cx="6.5" cy="20" r="1.5"/><circle cx="17.5" cy="20" r="1.5"/></svg>
+            <span>Com Acessibilidade</span>
+          </label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- LISTING -->
+    <section class="listing">
+      <div class="date-tabs-wrap">
+        <div class="date-tabs" id="dateTabs">
+          <button class="date-tab" data-date="2025-03-24">
+            <span class="date-day">Seg</span>
+            <span class="date-num">24 Mar</span>
+          </button>
+          <button class="date-tab" data-date="2025-03-25">
+            <span class="date-day">Ter</span>
+            <span class="date-num">25 Mar</span>
+          </button>
+          <button class="date-tab date-tab--active" data-date="2025-03-26">
+            <span class="date-day">Qua</span>
+            <span class="date-num">26 Mar</span>
+          </button>
+          <button class="date-tab" data-date="2025-03-27">
+            <span class="date-day">Qui</span>
+            <span class="date-num">27 Mar</span>
+          </button>
+          <button class="date-tab" data-date="2025-03-28">
+            <span class="date-day">Sex</span>
+            <span class="date-num">28 Mar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="trip-cards" id="tripCards">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">BüsCo</a>
+          <p class="footer-tagline">Viaje pelo Brasil com economia, eficiência e tranquilidade.<br>De promo você pode mais!</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h5 class="footer-col-title">Sobre a BusCo</h5>
+            <ul><li><a href="#">Quem Somos</a></li><li><a href="#">Trabalhe Conosco</a></li><li><a href="#">Imprensa</a></li><li><a href="#">Sustentabilidade</a></li></ul>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-col-title">Central de Ajuda</h5>
+            <ul><li><a href="#">FAQ</a></li><li><a href="#">Cancelamento</a></li><li><a href="#">Alteração de Bilhete</a></li><li><a href="#">Bagagem</a></li></ul>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-col-title">Informações</h5>
+            <ul><li><a href="#">Termos de Uso</a></li><li><a href="#">Privacidade</a></li><li><a href="#">Cookies</a></li><li><a href="#">Acessibilidade</a></li></ul>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-col-title">Nossos Portais</h5>
+            <ul><li><a href="#">BusCo Empresas</a></li><li><a href="#">BusCo Fretamento</a></li><li><a href="#">Seja um Parceiro</a></li></ul>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-col-title">Guias de Viagens</h5>
+            <ul><li><a href="#">São Paulo – RJ</a></li><li><a href="#">BH – Brasília</a></li><li><a href="#">Nordeste</a></li><li><a href="#">Sul do Brasil</a></li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span class="footer-copy">&copy; 2025 BusCo Tecnologia S.A. Todos os direitos reservados.</span>
+          <span class="footer-cnpj">CNPJ: 00.000.000/0001-00</span>
+        </div>
+        <div class="footer-apps">
+          <a href="#" class="app-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            App Store
+          </a>
+          <a href="#" class="app-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76a2 2 0 0 0 2.73.73l9.64-5.56-2.36-2.36-10.01 7.19zM20.84 10.5l-3.32-1.92-2.65 2.65 2.65 2.65 3.35-1.93a1.99 1.99 0 0 0 0-3.45zM2 1.24A2 2 0 0 0 1 3v18a2 2 0 0 0 1 1.76l.13.07 10.08-10.08v-.24L2.13 1.17 2 1.24zm11.55 11.59l-3.27 3.27-7.64-7.64L13.55 1.2l3.27 3.27-3.27 7.36z"/></svg>
+            Google Play
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
